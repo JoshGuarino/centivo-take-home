@@ -19,7 +19,7 @@
   },
   "homepage": "https://github.com/JoshGuarino/centivo-take-home#readme",
   "dependencies": {
-    "express": "^5.1.0",
+    "express": "^5.2.0",
     "mongoose": "^8.16.2"
   },
   "devDependencies": {
